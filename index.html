@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Course Registration Form</h1>
+    <form action="http://127.0.0.1:5500/MiniProject-6/submit.html">
+       <fieldset>
+         <legend><b>Personal Details</b></legend>
+        <table >
+            <tr>
+                <td><label for="firstname">First Name</label></td>
+                <td><input required name="firstname" id="fn" placeholder="Ex: Mohammed" type="text"></td>
+                
+            </tr>
+            <tr>
+                <td><label for="lastname">Lastname</label></td>
+                <td><input required  type="text" id="ln" name="lastname" placeholder="Ex: Khan"></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Mobile Number</label></td>
+
+                <td>
+                    <select name="countrycode" id="CC">
+                        <option value="+91">+91</option>
+                        <option value="+61">+61</option>
+                        <option value="+54">+54</option>
+                        <option value="+43">+43</option>
+                        <option value="+88">+88</option>
+                        <option value="+46">+46</option>
+                    </select>
+                    <input required name="phone" type="tel" placeholder="Ex: 9380133343" size="13px">
+                    
+                </td>
+            </tr>
+            <tr>
+                <td><label for="mail">Email</label></td>
+                <td><input required type="email" placeholder="Ex: mohammedxubairr@gmail.com"></td>
+            </tr>
+            <tr>
+                <td><label for="Pass">Password</label></td>
+                <td><input required type="password" placeholder="Min 8 characters"></td>
+            </tr>
+            <tr>
+                <td><label for="Pass"></label>Confirm Password</td>
+                <td><input required type="password" placeholder="Min 8 characters"></td>
+            </tr>
+            <tr>
+                <td><label for="DOB">Date of Birth</label></td>
+                <td><input required type="date"></td>
+            </tr>
+            <tr>
+                <td><label for="gen">Gender</label></td>
+                <td><input required name="Gender" value="Male" type="radio">
+                    <label for="gen">Male</label>
+                    <input required name="Gender" value="Female" type="radio">
+                    <label for="gen">Female</label>
+                    <input required name="Gender" value="Others" type="radio">
+                    <label for="gen">Others</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="city">Select City</label></td>
+                <td><select name="city" id="CY">
+                    <option value="Bangalore">Bangalore</option>
+                    <option value="Kolkata">Kolkata</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Chennai">Chennai</option>
+                    <option value="TamilNadu">TamilNadu</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="photo">Upload Document</label></td>
+                <td><input required type="file"></td>
+            </tr>
+            
+
+        </table><br>
+        <input type="Reset">
+    
+       </fieldset>
+
+       <fieldset>
+        <legend><b>Course Details</b></legend>
+        <label for="course">Select Course</label>
+        <select name="course" id="crs">
+            <option value="Java Full Stack">Java Full Stack</option>
+            <option value="Python Full Stack">Python Full Stack</option>
+            <option value="React Course">React Course</option>
+            <option value="AI-ML">AI-ML</option>
+        </select><br><br>
+        <label id="Mode" for="Mode">Course Mode</label>
+        <input type="radio" name="Mode">
+        <label for="Mode">Online</label>
+        <input type="radio" name="Mode">
+        <label for="Mode" >Offline</label><br><br>
+        <label for="Suggestions">Comments</label><br>
+        <textarea  name="Suggestions" id="SG"  placeholder="Any Suggestions" rows="5" cols="50"></textarea><br><br>
+        <input type="submit">
+
+       </fieldset>
+    </form>
+    
+</body>
+</html>
